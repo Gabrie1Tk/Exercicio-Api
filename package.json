@@ -1,0 +1,19 @@
+{
+  "name": "posts-api",
+  "version": "1.0.0",
+  "description": "API REST para gerenciamento de postagens com cache Redis e compressão HTTP",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.18.2",
+    "express-redis-cache": "^1.1.3",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
