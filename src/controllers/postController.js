@@ -1,14 +1,5 @@
 const postService = require('../services/postService');
 
-/**
- * Controlador de Postagens.
- * Responsável por tratar as requisições HTTP, chamar o serviço e retornar as respostas.
- */
-
-/**
- * GET /posts
- * Lista todas as postagens.
- */
 const listarTodos = async (req, res, next) => {
   try {
     const posts = await postService.listarTodos();
@@ -22,10 +13,6 @@ const listarTodos = async (req, res, next) => {
   }
 };
 
-/**
- * GET /posts/:id
- * Busca uma postagem pelo ID.
- */
 const buscarPorId = async (req, res, next) => {
   try {
     const post = await postService.buscarPorId(req.params.id);
@@ -38,10 +25,6 @@ const buscarPorId = async (req, res, next) => {
   }
 };
 
-/**
- * GET /posts/buscar?titulo=...&autor=...
- * Busca postagens por título e/ou autor via query string.
- */
 const buscarPorTituloOuAutor = async (req, res, next) => {
   try {
     const { titulo, autor } = req.query;
@@ -56,10 +39,6 @@ const buscarPorTituloOuAutor = async (req, res, next) => {
   }
 };
 
-/**
- * POST /posts
- * Cria uma nova postagem.
- */
 const criarPost = async (req, res, next) => {
   try {
     const { titulo, conteudo, autor } = req.body;

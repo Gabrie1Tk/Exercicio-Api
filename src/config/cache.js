@@ -4,7 +4,7 @@ const cache = expressRedisCache({
   prefix: 'posts-api',
   host: process.env.REDIS_HOST || 'localhost',
   port: process.env.REDIS_PORT || 6379,
-  expire: 60 * 5, // 5 minutos de TTL padrão
+  expire: 60 * 5,
 });
 
 cache.on('error', (err) => {

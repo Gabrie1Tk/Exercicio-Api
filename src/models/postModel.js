@@ -1,10 +1,5 @@
 const { v4: uuidv4 } = require('uuid');
 
-/**
- * Simulação de banco de dados em memória.
- * Em um projeto real, este módulo seria substituído por um ORM (ex: Mongoose, Sequelize)
- * ou um client de banco de dados.
- */
 let posts = [
   {
     id: uuidv4(),
@@ -29,9 +24,6 @@ let posts = [
   },
 ];
 
-/**
- * Retorna todas as postagens.
- */
 const findAll = () => {
   return Promise.resolve([...posts]);
 };

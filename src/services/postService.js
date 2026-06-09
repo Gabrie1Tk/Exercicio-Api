@@ -1,13 +1,5 @@
 const postModel = require('../models/postModel');
 
-/**
- * Serviço de Postagens.
- * Contém a lógica de negócio e validações antes de acessar o modelo.
- */
-
-/**
- * Retorna todas as postagens.
- */
 const listarTodos = async () => {
   return await postModel.findAll();
 };

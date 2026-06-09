@@ -4,11 +4,6 @@ const postController = require('../controllers/postController');
 const cache = require('../config/cache');
 const invalidateCache = require('../middlewares/invalidateCache');
 
-/**
- * Wrapper seguro para o middleware de cache.
- * Se o Redis estiver offline, o middleware é ignorado e a requisição
- * prossegue normalmente, evitando falha total da aplicação.
- */
 const safeCache = (duration) => (req, res, next) => {
   if (!cache.client || !cache.client.isReady) {
     return next();
